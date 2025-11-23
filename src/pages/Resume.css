@@ -1,0 +1,317 @@
+:root {
+    --netflix-bg: #141414;
+    --netflix-red: #E50914;
+    --netflix-white: #ffffff;
+    --netflix-gray: #808080;
+    --netflix-light-gray: #b3b3b3;
+    --netflix-dark: #000000;
+}
+
+.resume-wrapper {
+    padding: 80px 20px 20px;
+    background: var(--netflix-dark);
+    min-height: 100vh;
+}
+
+.resume-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--netflix-bg);
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(229, 9, 20, 0.3);
+}
+
+.resume-container header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--netflix-red);
+}
+
+.resume-container header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    margin: 0;
+    color: var(--netflix-red);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.resume-container header .sub {
+    font-size: 1.1rem;
+    color: var(--netflix-light-gray);
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+.resume-container .contacts {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: var(--netflix-gray);
+}
+
+.resume-container .contacts a {
+    color: var(--netflix-red);
+    text-decoration: none;
+    margin: 0 8px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.resume-container .contacts a:hover {
+    color: #ff0a16;
+    text-decoration: underline;
+}
+
+.resume-container hr.section {
+    border: none;
+    border-top: 1px solid #333;
+    margin: 25px 0;
+}
+
+.resume-container h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    margin: 0 0 15px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--netflix-red);
+    border-left: 4px solid var(--netflix-red);
+    padding-left: 12px;
+}
+
+.resume-container .content p,
+.resume-container ul {
+    margin: 8px 0;
+    color: var(--netflix-light-gray);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.resume-container .content p strong,
+.resume-container ul strong {
+    color: var(--netflix-white);
+    font-weight: 600;
+}
+
+.resume-container .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.resume-container .skill {
+    background: var(--netflix-dark);
+    border: 1px solid var(--netflix-red);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: var(--netflix-white);
+    transition: all 0.3s;
+}
+
+.resume-container .skill:hover {
+    background: var(--netflix-red);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(229, 9, 20, 0.4);
+}
+
+.resume-container .projects {
+    list-style: none;
+    padding-left: 0;
+}
+
+.resume-container .projects li {
+    margin: 15px 0;
+    padding-left: 20px;
+    border-left: 2px solid var(--netflix-red);
+    transition: border-color 0.3s;
+}
+
+.resume-container .projects li:hover {
+    border-left-color: #ff0a16;
+}
+
+.resume-container .cert a {
+    color: var(--netflix-red);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.resume-container .cert a:hover {
+    color: #ff0a16;
+    text-decoration: underline;
+}
+
+.resume-container .cert {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding-left: 0;
+}
+
+.resume-container .cert li {
+    margin: 0;
+    padding: 12px;
+    background: rgba(229, 9, 20, 0.05);
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.resume-container .cert li:hover {
+    background: rgba(229, 9, 20, 0.1);
+    transform: translateY(-2px);
+}
+
+.resume-container .small {
+    font-size: 0.95rem;
+    color: var(--netflix-light-gray);
+}
+
+/* PDF/Print Optimization - White background for printing */
+@media print {
+    @page {
+        size: A4;
+        margin: 1cm;
+    }
+
+    .resume-wrapper {
+        background: #fff;
+        padding: 0;
+        margin: 0;
+    }
+
+    .resume-container {
+        background: #fff;
+        box-shadow: none;
+        border: none;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 0;
+        width: 100%;
+    }
+
+    .resume-container header {
+        border-bottom-color: #E50914;
+    }
+
+    .resume-container header h1 {
+        color: #E50914;
+        font-size: 28pt;
+    }
+
+    .resume-container header .sub,
+    .resume-container .contacts {
+        color: #333;
+        font-size: 10pt;
+    }
+
+    .resume-container .contacts a {
+        color: #0b6fff;
+    }
+
+    .resume-container hr.section {
+        border-top-color: #ddd;
+        margin: 15px 0;
+    }
+
+    .resume-container h2 {
+        color: #E50914;
+        font-size: 14pt;
+        margin: 15px 0 8px 0;
+    }
+
+    .resume-container .content p,
+    .resume-container ul,
+    .resume-container .small {
+        color: #333;
+        margin: 4px 0;
+        line-height: 1.5;
+        font-size: 10pt;
+    }
+
+    .resume-container .content p strong,
+    .resume-container ul strong {
+        color: #000;
+    }
+
+    .resume-container .projects li {
+        margin: 8px 0;
+        border-left-color: #E50914;
+    }
+
+    .resume-container .skills {
+        margin-top: 5px;
+        gap: 6px;
+    }
+
+    .resume-container .skill {
+        background: #fff;
+        border-color: #E50914;
+        color: #000;
+        padding: 4px 10px;
+        font-size: 9pt;
+    }
+
+    .resume-container .cert {
+        gap: 8px;
+    }
+
+    .resume-container .cert li {
+        background: #f9f9f9;
+        padding: 8px;
+    }
+
+    .resume-container .cert a {
+        color: #0b6fff;
+    }
+
+    section,
+    header {
+        break-inside: avoid;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .resume-wrapper {
+        padding: 60px 10px 10px;
+    }
+
+    .resume-container {
+        padding: 25px 20px;
+    }
+
+    .resume-container header h1 {
+        font-size: 2.5rem;
+    }
+
+    .resume-container header .sub {
+        font-size: 0.9rem;
+    }
+
+    .resume-container .contacts {
+        font-size: 0.85rem;
+    }
+
+    .resume-container h2 {
+        font-size: 1.3rem;
+    }
+
+    .resume-container .cert {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-container .skills {
+        gap: 8px;
+    }
+
+    .resume-container .skill {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+}
